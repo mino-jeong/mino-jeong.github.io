@@ -1,27 +1,36 @@
 # Spring 2027 (Tentative)
 
-- title: 'MATH 250B: Commutative Algebra'
+- title: 'DATA 89: Mathematical and Graphical Foundations of Probability'
+  num: 250
+  grade: '<strong>(GRD)</strong>'
+  professor: 'Alexander Strang'
+  field: intro
+  topic: 'Introductory'
+  term: 2027-1
+  textbook: "(To be determined)"
+
+- title: 'MATH 106: Mathematical Probability Theory'
+  num: 350
+  grade: '<strong>(GRD)</strong>'
+  professor: 'Steven Evans'
+  field: prob
+  topic: 'Probability'
+  term: 2027-1
+  textbook: "(To be determined)"
+
+- title: 'MATH 135: Introduction to the Theory of Sets'
+  num: 1135
+  grade: '<strong>(GRD)</strong>'
+  professor: 'Obrad Kasum'
+  field: found
+  topic: 'Foundations'
+  term: 2027-1
+  textbook: "(To be determined)"
+
+- title: 'MATH 250B: Commutative Algebra (MATH 199 officially)'
   num: 1250.2
-  grade: '<strong>(GRD)</strong>'
+  grade: '<strong>(P/NP)</strong>'
   professor: 'David Eisenbud'
-  field: alg
-  topic: 'Algebra'
-  term: 2027-1
-  textbook: "(To be determined)"
-
-- title: 'MATH 252: Representation Theory'
-  num: 1252
-  grade: '<strong>(GRD)</strong>'
-  professor: 'Vera Serganova'
-  field: alg
-  topic: 'Algebra'
-  term: 2027-1
-  textbook: "(To be determined)"
-
-- title: 'MATH 256B: Algebraic Geometry'
-  num: 1256.2
-  grade: '<strong>(GRD)</strong>'
-  professor: 'Mark Haiman'
   field: alg
   topic: 'Algebra'
   term: 2027-1
@@ -71,8 +80,8 @@
   num: 491
   grade: '<strong>IP (S/U)</strong>'
   professor: 'Faculty'
-  field: other
-  topic: 'Other'
+  field: sem
+  topic: 'Seminar'
   term: 2026-2
   textbook: "Faculty Presentation Materials"
 
@@ -155,8 +164,8 @@
   num: 102
   grade: '<strong>A+</strong>'
   professor: 'Jiewon Park'
-  field: other
-  topic: 'Basic'
+  field: intro
+  topic: 'Introductory'
   term: 2025-2
   textbook: "Kim's 25 Lectures for Undergraduate Calculus II"
 
@@ -208,8 +217,8 @@
   num: 101
   grade: '<strong>A-</strong>'
   professor: 'Andreas Holmsen'
-  field: other
-  topic: 'Basic'
+  field: intro
+  topic: 'Introductory'
   term: 2025-1
   textbook: "Kim's 25 Lectures for Undergraduate Calculus I"
 
@@ -217,8 +226,8 @@
   num: 109
   grade: '<strong>B+</strong>'
   professor: 'Dongyoup Suh'
-  field: other
-  topic: 'Basic'
+  field: intro
+  topic: 'Introductory'
   term: 2025-1
   textbook: "Anton's Contemporary Linear Algebra (ch. 1.1–8.6)"
 
